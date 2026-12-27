@@ -11,7 +11,7 @@ import urllib.request
 
 REPO = "ruodou233/work-to-skill"
 SKILL = "work-to-skill"
-LOCAL = "v2026.12.28.2"
+LOCAL = "v2026.12.28.3"
 TTL = 86400
 
 
